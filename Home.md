@@ -11,7 +11,7 @@ To get started, you need to install the software needed to write and compile the
 * Visit http://www.tug.org/mactex/index.html and instal either MacTex (ca 5 GB) or BasicTex (much smaller). MacTex contains all of the packages that you will have to use. BasicTex lacks support for several of the packages.
 * If you decide to install BasicTex. Install Homebrew and MikTex according to instructions on https://miktex.org/howto/install-miktex-mac.
 
-I first tried to make it work with BasicTex but it required me to install a lot of the packages manually, which became to difficult when some packages were nestled. I think it was because Homebrew and MikTex didn't work correctly for me.
+I first tried to make it work with BasicTex. It required me to install a lot of the packages manually, which became to difficult when some packages were nestled. I think this it's not supposed to work this way and suspect that Homebrew and MikTex didn't work correctly for me. From what I understand, they should automatically install all the necessary packages when you need them instantly. It might be a good idea to try BasicTex first and then upgrade with MacTex if you have the same problem.
 
 ### Installing TexMaker
 Visit http://www.xm1math.net/texmaker/ and install TexMaker.
