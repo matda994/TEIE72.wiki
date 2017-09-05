@@ -1,9 +1,7 @@
-Welcome to the TEIE72 wiki! 
 
-I thought it might be convenient to post the information regarding the repository and LaTex on this Wiki rather than on Slack. 
+I thought it might be convenient to post the information regarding the repository and setting up LaTex on this Wiki rather than on Slack. 
 
-## Setting Up LaTex Project Environment
-To get started, you need to install the software needed to write and compile the LaTex code. After that you need to install a text editor for creating and editing LaTex projects.
+To get started, you need to install the software needed to write and compile the LaTex code. After that you need to install a text editor for creating and editing LaTex projects. That's basically everything you need to do!
 
 ### Installing Mactex or BasicTex with Homebrew and MikTex
 * Visit http://www.tug.org/mactex/index.html and instal either MacTex (ca 5 GB) or BasicTex (much smaller). MacTex contains all of the packages that you will have to use. BasicTex lacks support for several of the packages.
@@ -14,5 +12,5 @@ I first tried to make it work with BasicTex. It required me to install a lot of 
 ### Installing TexMaker
 Visit http://www.xm1math.net/texmaker/ and install TexMaker.
 
-## TexMaker Hacks
+### TexMaker Configuration
 * To be able to write a text in Swedish with åäö you need to have the right encoding. There might be a build error if you have the wrong setting for your editor. This can be changed manually via going to Options-->Configure-->Editor in the menu and changing the font encoding to ISO-8859-1. I know that we have different operating systems on our computers and hope that there wont be a mismatch problem when we share the .tex-file.
