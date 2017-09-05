@@ -1,8 +1,6 @@
 Welcome to the TEIE72 wiki! 
 
-I thought it might be convenient to keep post information regarding the project on this Wiki rather than on Slack. 
-
-# Working With LaTex
+I thought it might be convenient to post the information regarding the repository and LaTex on this Wiki rather than on Slack. 
 
 ## Setting Up LaTex Project Environment
 To get started, you need to install the software needed to write and compile the LaTex code. After that you need to install a text editor for creating and editing LaTex projects.
