@@ -2,7 +2,7 @@ Welcome to the TEIE72 wiki!
 
 I thought it might be convenient to keep post information regarding the project on this Wiki rather than on Slack. 
 
-# Working With Latex
+# Working With LaTex
 
 ## Setting Up LaTex Project Environment
 To get started, you need to install the software needed to write and compile the LaTex language. After that you need to install a text editor for creating and editing LaTex projects.
@@ -15,3 +15,6 @@ I first tried to make it work with BasicTex but it required me to install a lot 
 
 ### Installing TexMaker
 Visit http://www.xm1math.net/texmaker/ and install TexMaker.
+
+## TexMaker Hacks
+* To be able to write a text in Swedish with åäö you need to have the right encoding. There might be a build error if you have the wrong setting for your editor. This can be changed manually via going to Options-->Configure-->Editor in the menu and changing the font encoding to ISO-8859-1. I know that we have different operating systems on our computers and hope that there wont be a mismatch problem when we share the .tex-file.
