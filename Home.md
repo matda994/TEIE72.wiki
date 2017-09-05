@@ -5,7 +5,7 @@ I thought it might be convenient to keep post information regarding the project 
 # Working With LaTex
 
 ## Setting Up LaTex Project Environment
-To get started, you need to install the software needed to write and compile the LaTex language. After that you need to install a text editor for creating and editing LaTex projects.
+To get started, you need to install the software needed to write and compile the LaTex code. After that you need to install a text editor for creating and editing LaTex projects.
 
 ### Installing Mactex or BasicTex with Homebrew and MikTex
 * Visit http://www.tug.org/mactex/index.html and instal either MacTex (ca 5 GB) or BasicTex (much smaller). MacTex contains all of the packages that you will have to use. BasicTex lacks support for several of the packages.
